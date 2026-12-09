@@ -1,4 +1,4 @@
-# ChromaFace 🎨🧠
+# ChromaFace 🎨🧠 
 
 **Analizador facial y asistente de colorimetría personalizado con IA generativa.**
 
@@ -96,14 +96,16 @@ flowchart TB
 
 ---
 
-## 🗺️ Roadmap de implementación
+## 🗺️ Roadmap de implementación 
+
+**Fecha de Inicio de proyecto: 22/12**
 
 | Fase | Entregable | Duración estimada |
 |---|---|---|
-| **0. Preparación** | Repositorio, estructura Maven multi-módulo, documentación de colorimetría, selección de modelos ONNX | 1–2 semanas |
-| **1. Visión + Colorimetría (MVP)** | Endpoint `POST /analyze` que recibe una selfie y devuelve subtono + estación + confianza | 3–4 semanas |
-| **2. Ingesta + RAG** | Pipeline de ingesta a pgvector y endpoint `POST /chat` con contexto | 3–4 semanas |
-| **3. Frontend** | UI Angular + Tailwind: subida de imagen, paleta y chat | 2–3 semanas |
+| **0. Preparación** | Repositorio, estructura Maven multi-módulo, documentación de colorimetría, selección de modelos ONNX | 1 semana |
+| **1. Visión + Colorimetría (MVP)** | Endpoint `POST /analyze` que recibe una selfie y devuelve subtono + estación + confianza | 1–2 semanas |
+| **2. Ingesta + RAG** | Pipeline de ingesta a pgvector y endpoint `POST /chat` con contexto | 1-2 semanas |
+| **3. Frontend** | UI Angular + Tailwind: subida de imagen, paleta y chat | 2 semanas |
 | **4. DevOps + Observabilidad** | CI/CD completo, JaCoCo/Checkstyle/PMD, logs estructurados, trazas OpenTelemetry | 1–2 semanas |
 | **5. Pulido y demo** | README, diagramas, video demo, despliegue público | 1 semana |
 
